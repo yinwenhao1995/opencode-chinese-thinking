@@ -7,7 +7,7 @@ authors:
   - family-names: yinwenhao
     given-names: yinwenhao
     alias: yinwenhao1995
-version: 0.2.0
+version: 0.2.1
 date-released: 2026-12-31
 license: MIT
 repository-code: "https://github.com/yinwenhao1995/opencode-chinese-thinking"
@@ -28,7 +28,7 @@ preferred-citation:
     - family-names: yinwenhao
       given-names: yinwenhao
       alias: yinwenhao1995
-  version: 0.2.0
+  version: 0.2.1
   date-released: 2026-12-31
   license: MIT
   repository-code: "https://github.com/yinwenhao1995/opencode-chinese-thinking"

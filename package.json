@@ -1,6 +1,6 @@
 {
   "name": "chinese-thinking",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "OpenCode V2 插件：让 DeepSeek、Qwen、Kimi、GLM 等国产模型在思考时默认使用中文，术语可保留原文，并在桌面端提供功能开关。",
   "license": "MIT",
@@ -34,6 +34,7 @@
     "src",
     "gui",
     "README.md",
+    "AI_INSTALL.md",
     "CHANGELOG.md",
     "CITATION.cff",
     "LICENSE"

@@ -1,0 +1,15 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "chinese-thinking"
+name = "中文思考约束"
+version = "0.2.0"
+contract = "1.22"
+entry = "init.js"
+description = "让 DeepSeek、Qwen 等国产模型默认使用中文思考，术语可保留原文，并可在插件设置中开关。"
+capabilities = ["server-rpc"]
+license = "MIT"
+
+[[settings_search]]
+id = "chinese-thinking.enabled"
+page = "chinese-thinking"
+title = "启用中文思考约束"
+description = "国产模型推理时默认使用中文思考，专业术语可保留原文。"

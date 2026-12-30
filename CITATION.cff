@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "如果本项目或本插件的设计对您的研究、开发或文档有所帮助，请引用本仓库。"
+type: software
+title: "opencode-chinese-thinking"
+abstract: "OpenCode V2 插件：让 DeepSeek、Qwen、Kimi、GLM 等国产模型在内部推理时默认使用中文思考，同时允许技术术语保留原文，并在桌面端提供可开关的设置页。"
+authors:
+  - family-names: yinwenhao
+    given-names: yinwenhao
+    alias: yinwenhao1995
+version: 0.2.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/yinwenhao1995/opencode-chinese-thinking"
+url: "https://github.com/yinwenhao1995/opencode-chinese-thinking"
+keywords:
+  - opencode
+  - opencode-plugin
+  - chinese-thinking
+  - reasoning-language
+  - deepseek
+  - qwen
+  - kimi
+  - glm
+preferred-citation:
+  type: software
+  title: "opencode-chinese-thinking: OpenCode 国产模型中文思考约束插件"
+  authors:
+    - family-names: yinwenhao
+      given-names: yinwenhao
+      alias: yinwenhao1995
+  version: 0.2.0
+  date-released: 2026-12-31
+  license: MIT
+  repository-code: "https://github.com/yinwenhao1995/opencode-chinese-thinking"
+  url: "https://github.com/yinwenhao1995/opencode-chinese-thinking"

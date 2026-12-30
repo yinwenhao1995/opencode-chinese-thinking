@@ -1,0 +1,48 @@
+{
+  "name": "chinese-thinking",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "OpenCode V2 插件：让 DeepSeek、Qwen、Kimi、GLM 等国产模型在思考时默认使用中文，术语可保留原文，并在桌面端提供功能开关。",
+  "license": "MIT",
+  "author": "yinwenhao1995",
+  "homepage": "https://github.com/yinwenhao1995/opencode-chinese-thinking#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yinwenhao1995/opencode-chinese-thinking.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yinwenhao1995/opencode-chinese-thinking/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-v2",
+    "opencode-desktop",
+    "chinese-thinking",
+    "deepseek",
+    "qwen",
+    "kimi",
+    "glm",
+    "reasoning-language"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui",
+    "README.md",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check gui/init.js",
+    "pack": "npm pack"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.0"
+  }
+}
